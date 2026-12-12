@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Dependencies: update golang.org/x/net to v0.65.0 (with the x/crypto, x/sys, x/term, x/sync and x/text minimums it requires), clearing GO-2026-7051 and GO-2026-7052.
+- Builds: use Go 1.27.5 for development, CI, release verification, and Docker while retaining the Go 1.27.0 source minimum.
+
 ## 0.18.1 - 2026-09-07
 
 **Highlights:** bounded memory use when generating waveforms for long voice notes.
